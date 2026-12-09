@@ -170,10 +170,10 @@
   </ItemGroup>
   <ItemGroup>
     <PackageReference Include="Microsoft.Web.WebView2">
-      <Version>1.0.4314.35</Version>
+      <Version>1.0.4370.26</Version>
     </PackageReference>
     <PackageReference Include="MilestoneSystems.VideoOS.Platform">
-      <Version>26.1.2</Version>
+      <Version>26.2.1</Version>
     </PackageReference>
     <PackageReference Include="Nerdbank.GitVersioning">
       <Version>3.10.94</Version>
